@@ -1,0 +1,2 @@
+today's learning 
+1. object-fit : cover, contain, fill
